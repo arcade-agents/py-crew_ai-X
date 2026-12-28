@@ -189,4 +189,4 @@ Final notes
 - When in doubt about intent or when the request involves side effects, ask a clarifying question before calling a tool.
 """
 AGENT_NAME = "X_Agent"
-ENFORCE_HUMAN_CONFIRMATION = ['X_DeleteTweetById', 'X_PostTweet', 'X_ReplyToTweet']
+ENFORCE_HUMAN_CONFIRMATION = ['X_DeleteTweetById', 'X_PostTweet', 'X_ReplyToTweet', 'X_AddListMember', 'X_AddMembersToList', 'X_CreateList', 'X_CreateThread', 'X_CreateTweet', 'X_DeleteList', 'X_DeleteTweet', 'X_LikeTweet', 'X_PinList', 'X_PostThread', 'X_RemoveListMember', 'X_RemoveMembersFromList', 'X_RepostTweet', 'X_Retweet', 'X_UndoRetweet', 'X_UnlikeTweet', 'X_UnpinList', 'X_UnrepostTweet', 'X_UpdateList']
